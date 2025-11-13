@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- TEMA PARA MODO DÍA -->
+    <style name="Theme.EtPro" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Color Primario: El verde que quieres para toda la app -->
+        <item name="colorPrimary">#008f39</item>
+        <item name="colorPrimaryVariant">#006f2f</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Color de la barra de estado superior -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Fondo claro para las pantallas en modo día -->
+        <item name="android:windowBackground">#FFFFFF</item>
+
+    </style>
+</resources>

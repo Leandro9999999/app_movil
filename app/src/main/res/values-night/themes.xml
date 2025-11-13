@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- TEMA PARA MODO NOCHE -->
+    <style name="Theme.EtPro" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- Color Primario: Mantenemos el verde para consistencia -->
+        <item name="colorPrimary">#008f39</item>
+        <item name="colorPrimaryVariant">#006f2f</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+
+        <!-- Color de la barra de estado superior -->
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+
+        <!-- Fondo oscuro para las pantallas en modo noche -->
+        <item name="android:windowBackground">#121212</item>
+
+    </style>
+</resources>

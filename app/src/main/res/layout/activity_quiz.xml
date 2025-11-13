@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFB"
+    android:padding="12dp">
+
+    <!-- 🧾 INTRODUCCIÓN (SIN CAMBIOS) -->
+    <LinearLayout
+        android:id="@+id/intro_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@drawable/intro_background"
+        android:elevation="8dp"
+        android:layout_centerInParent="true">
+
+        <TextView
+            android:id="@+id/intro_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bienvenido al Quiz"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:paddingBottom="12dp" />
+
+        <ProgressBar
+            android:id="@+id/intro_progress"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:indeterminateTint="#FFFFFF"
+            android:indeterminate="true" />
+    </LinearLayout>
+
+    <!-- 🌱 QUIZ (CON BOTONES CORREGIDOS) -->
+    <LinearLayout
+        android:id="@+id/quiz_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:visibility="gone"
+        android:padding="14dp"
+        android:background="@android:color/white"
+        android:elevation="4dp"
+        android:layout_margin="8dp"
+        android:clipToOutline="true"
+        android:layout_centerInParent="true">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/duo_character"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="8dp"
+            app:lottie_rawRes="@raw/animabot"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true" />
+
+        <TextView
+            android:id="@+id/question_counter_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pregunta 1 de 7"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#008f39" />
+
+        <TextView
+            android:id="@+id/question_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:text="Aquí va el texto de la pregunta..."
+            android:textSize="18sp"
+            android:textColor="#1B1B1B"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Opciones (CON EL COLOR CORREGIDO) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/option_a_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción A"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#008f39"
+            app:cornerRadius="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/option_b_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción B"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#008f39"
+            app:cornerRadius="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/option_c_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción C"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#008f39"
+            app:cornerRadius="16dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/option_d_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opción D"
+            android:layout_marginTop="5dp"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            app:backgroundTint="#008f39"
+            app:cornerRadius="16dp"
+            android:visibility="visible" />
+    </LinearLayout>
+
+</RelativeLayout>
